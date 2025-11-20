@@ -1,18 +1,18 @@
 {
   "files": {
-    "main.css": "/Gokul-Victus/Nxt-Trendz-Protected-Route.git/static/css/main.6893bce2.chunk.css",
-    "main.js": "/Gokul-Victus/Nxt-Trendz-Protected-Route.git/static/js/main.89729c25.chunk.js",
-    "main.js.map": "/Gokul-Victus/Nxt-Trendz-Protected-Route.git/static/js/main.89729c25.chunk.js.map",
-    "runtime-main.js": "/Gokul-Victus/Nxt-Trendz-Protected-Route.git/static/js/runtime-main.12431fe0.js",
-    "runtime-main.js.map": "/Gokul-Victus/Nxt-Trendz-Protected-Route.git/static/js/runtime-main.12431fe0.js.map",
-    "static/js/2.540bace5.chunk.js": "/Gokul-Victus/Nxt-Trendz-Protected-Route.git/static/js/2.540bace5.chunk.js",
-    "static/js/2.540bace5.chunk.js.map": "/Gokul-Victus/Nxt-Trendz-Protected-Route.git/static/js/2.540bace5.chunk.js.map",
-    "index.html": "/Gokul-Victus/Nxt-Trendz-Protected-Route.git/index.html",
-    "static/css/main.6893bce2.chunk.css.map": "/Gokul-Victus/Nxt-Trendz-Protected-Route.git/static/css/main.6893bce2.chunk.css.map",
-    "static/js/2.540bace5.chunk.js.LICENSE.txt": "/Gokul-Victus/Nxt-Trendz-Protected-Route.git/static/js/2.540bace5.chunk.js.LICENSE.txt"
+    "main.css": "/Nxt-Trendz-Protected-Route/static/css/main.6893bce2.chunk.css",
+    "main.js": "/Nxt-Trendz-Protected-Route/static/js/main.89729c25.chunk.js",
+    "main.js.map": "/Nxt-Trendz-Protected-Route/static/js/main.89729c25.chunk.js.map",
+    "runtime-main.js": "/Nxt-Trendz-Protected-Route/static/js/runtime-main.86b6a53b.js",
+    "runtime-main.js.map": "/Nxt-Trendz-Protected-Route/static/js/runtime-main.86b6a53b.js.map",
+    "static/js/2.540bace5.chunk.js": "/Nxt-Trendz-Protected-Route/static/js/2.540bace5.chunk.js",
+    "static/js/2.540bace5.chunk.js.map": "/Nxt-Trendz-Protected-Route/static/js/2.540bace5.chunk.js.map",
+    "index.html": "/Nxt-Trendz-Protected-Route/index.html",
+    "static/css/main.6893bce2.chunk.css.map": "/Nxt-Trendz-Protected-Route/static/css/main.6893bce2.chunk.css.map",
+    "static/js/2.540bace5.chunk.js.LICENSE.txt": "/Nxt-Trendz-Protected-Route/static/js/2.540bace5.chunk.js.LICENSE.txt"
   },
   "entrypoints": [
-    "static/js/runtime-main.12431fe0.js",
+    "static/js/runtime-main.86b6a53b.js",
     "static/js/2.540bace5.chunk.js",
     "static/css/main.6893bce2.chunk.css",
     "static/js/main.89729c25.chunk.js"
